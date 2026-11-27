@@ -115,25 +115,24 @@ tr.paper-row:last-child {
 }
 
 td.paper-thumb-cell {
-  width: 160px;
-  min-width: 120px;
-  vertical-align: top;
-  padding: 0.75rem 1rem 0.75rem 0;
+  width: 28%;
+  min-width: 180px;
+  vertical-align: middle;
+  padding: 0.85rem 1.25rem 0.85rem 0;
 }
 
 img.paper-thumb {
-  width: 140px;
-  height: 90px;
-  object-fit: cover;
+  width: 100%;
+  height: auto;
+  display: block;
   border-radius: 4px;
-  border: 1px solid #e0e0e0;
-  /* gray placeholder until real thumbnails are added */
-  background: #e8e8e8;
+  border: 1px solid #e8e8e8;
+  background: #fff;
 }
 
 td.paper-info-cell {
-  vertical-align: top;
-  padding: 0.75rem 0;
+  vertical-align: middle;
+  padding: 0.85rem 0;
 }
 
 .paper-title {
@@ -258,7 +257,6 @@ table.footer-table a:hover {
   img.paper-thumb {
     width: 100%;
     height: auto;
-    max-height: 180px;
   }
 
   td.paper-info-cell {
